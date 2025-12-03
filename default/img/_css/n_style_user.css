@@ -1,0 +1,215 @@
+@charset 'utf-8';
+
+/*****************************************************************
+   deletion of the current branch prohibited
+   powered by nnin ( http://www.nnin.com )
+*****************************************************************/
+
+
+/*****************************************************************
+�고듃由ъ뀑 & �고듃�ш린議곗젅 : 16px湲곕낯�ш린
+*****************************************************************/
+.ft_reset {
+    font-size: 13px;/* 14px, 15px, 16px ... */
+}
+
+@media all and (max-width: 768px) {
+    .ft_reset {
+        font-size: 14px;
+    }
+}
+
+
+
+
+
+
+
+/*****************************************************************
+�곷떒 踰꾪듉�� : �ъ슜�쒖뿉�� �꾨옒 �뚯뒪 ��젣 �먮뒗 鍮꾪솢�깊솕
+*****************************************************************/
+/* �쇳븨紐� 踰꾪듉(�곷떒) */
+.nt_shop {
+    display: none;
+}
+
+/* �ㅻⅨ �붿옄�� �댄렣蹂닿린 踰꾪듉 */
+.dropdown {
+    display: none;
+}
+
+/* �듬찓�� 踰꾪듉 */
+.nt_quick {
+    display: none;
+}
+
+/* �몄뼱 */
+.language {
+/*    display: none;*/
+}
+
+/* sns 踰꾪듉 */
+.nt_sns {
+    display: none;
+}
+/* 濡쒓렇�� 踰꾪듉 */
+.nt_login {
+/*    display: none;*/
+}
+
+
+
+
+
+
+
+/*****************************************************************
+�쇳븨紐� �곌껐 踰꾪듉 : �ъ슜�쒖뿉�� �꾨옒 �뚯뒪 ��젣 �먮뒗 鍮꾪솢�깊솕
+*****************************************************************/
+/* �쇳븨紐� 踰꾪듉(�섎떒) */
+.shoppingmall {
+/*    display: none !important;*/
+}
+
+
+
+
+
+
+
+/*****************************************************************
+�섎떒 �뺣낫 : 3�� 以묒뿉�� 1踰덉㎏, 2踰덉옱, 3踰덉㎏瑜� �좏깮�섏뿬 ��젣 / �대룞
+*****************************************************************/
+#n_footer > .sec02 > .container > .row > div:nth-child(2),
+#n_footer > .sec02 > .container > .row > div:nth-child(3) {
+    display: none;
+}
+#n_footer > .sec02 > .container > .row > div:nth-child(2) {
+    float: right;
+}
+@media all and (max-width: 991px) {
+    #n_footer > .sec02 > .container > .row > div:nth-child(2) {
+        float: left;
+    }
+}
+
+
+
+
+
+
+
+/*****************************************************************
+******************************************************************
+                    skin : �섎떒�꾩껜 : �ㅽ겕洹몃젅�� �ㅽ궓
+******************************************************************
+*****************************************************************/
+
+/* 怨듯넻�섎떒 諛곌꼍 */
+#n_footer {
+    background-color: #222;/**/
+    margin: 0px auto;
+}
+
+/* 怨듯넻�섎떒 諛곌꼍 */
+#n_footer .sec01 {
+    background-color: #333;/**/
+    margin-top: 0px;
+}
+
+
+
+/* 怨듯넻�섎떒 : HOME,GUIDE,AGREEMENT... */
+#n_footer .sec01 .sec01_01 ul li a {
+    color: #888;
+}
+#n_footer .sec01 .sec01_01 ul li a:hover {
+    color: #aaa;
+}
+
+/* 怨듯넻�섎떒 : admin, shoppingmall */
+#n_footer .sec01 .sec01_02 ul li a {
+    display: block;
+    background-color: #666;
+    border-radius: 2px;
+    padding: 5px 12px;
+    font-size: 0.875em;
+    color: #000;
+}
+#n_footer .sec01 .sec01_02 ul li:hover a {
+    background-color: #aaa;
+    color: #000;
+}
+
+
+
+/* 怨듯넻�섎떒 : 濡쒓퀬, 二쇱냼 ��... */
+#n_footer .sec02 .sec02_01 .ns_address h2 {
+    color: #ccc;
+}
+#n_footer .sec02 .sec02_01 .ns_address ul li {
+    color: #888;
+}
+#n_footer .sec02 .sec02_01 .ns_address .des {
+    color: #444;
+}
+#n_footer .sec02 .sec02_01 .ns_address .use {
+    background-color: #666;
+    color: #111;
+}
+
+
+
+/* 怨듯넻�섎떒 : QUICK LINK */
+#n_footer .sec02 .sec02_02 .ns_link h3 {
+    color: #bbb;
+}
+#n_footer .sec02 .sec02_02 .ns_link ul li a {
+    color: #666;
+}
+#n_footer .sec02 .sec02_02 .ns_link ul li a:hover {
+    color: #888;
+}
+#n_footer .sec02 .sec02_02 .ns_link .glyphicon {
+    color: #999;
+}
+
+/* 怨듯넻�섎떒 : familySite */
+#n_footer .sec02 .sec02_02 .ns_familySite h3 {
+    color: #bbb;
+}
+#n_footer .sec02 .sec02_02 .ns_familySite ul li {
+    opacity: 0.4;
+}
+
+
+
+/* shop : BANK INFO */
+#n_footer .sec02 .sec02_03 .ns_bank h3 {
+    color: #bbb;
+}
+#n_footer .sec02 .sec02_03 .ns_bank ul li {
+    color: #888;
+}
+#n_footer .sec02 .sec02_03 .ns_bank ul li span {
+    color: #666;
+}
+
+/* shop : ESCROW SERVICE */
+#n_footer .sec02 .sec02_03 .ns_escrow h3 {
+    color: #bbb;
+}
+#n_footer .sec02 .sec02_03 .ns_escrow p {
+    color: #555;
+}
+#n_footer .sec02 .sec02_03 .ns_escrow ul li {
+    opacity: 0.4;
+}
+
+
+
+
+
+
+
+
